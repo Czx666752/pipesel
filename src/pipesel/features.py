@@ -167,7 +167,7 @@ def extract_manifest(manifest_csv: str, out_npz: str, workers: int = 8,
                      proto: Protocol = PROTOCOL, log=print) -> dict:
     """Build the feature table from a CSV of (path,y,dia,batch).
 
-    White-box contract: on success the output npz carries a ``meta`` array with
+    Contract: on success the output npz carries a ``meta`` array with
     every protocol number used, so a reviewer can tell exactly which grid
     produced the numbers.
     """

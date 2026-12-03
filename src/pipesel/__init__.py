@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""pipesel — white-box feature-dimension selection for acoustic foreign-object
+"""pipesel — MLP-based feature-dimension selection for acoustic foreign-object
 detection in pipes.
 
 管道异物声学检测的特征定维流水线：把"候选特征池 → 逐维剔除 → 子集还原 →

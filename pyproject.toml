@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "pipesel"
 version = "1.0.0"
-description = "White-box feature-dimension selection for acoustic foreign-object detection in pipes / 管道异物声学检测的白盒特征定维流水线"
+description = "MLP-based feature-dimension selection for acoustic foreign-object detection in pipes / 管道异物声学检测的 MLP 特征定维流水线"
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
@@ -16,7 +16,7 @@ keywords = [
     "feature selection",
     "backward elimination",
     "reproducibility",
-    "white-box",
+    "mlp",
 ]
 classifiers = [
     "License :: OSI Approved :: MIT License",

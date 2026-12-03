@@ -14,7 +14,7 @@ from pathlib import Path
 
 import numpy as np
 
-from .whitebox import sha256_file
+from .mlp_pipeline import sha256_file
 
 
 def _read_csv(p):
@@ -157,7 +157,7 @@ def build(run_dir, lang: str = "zh") -> str:
         L.append("")
 
     inv = _inventory(run)
-    head("白盒文件清单 / White-box inventory")
+    head("逐文件清单 / File inventory")
     L.append("")
     L.append(f"共 {len(inv)} 个文件 / {len(inv)} files.")
     L.append("")

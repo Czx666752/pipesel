@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Dataset loading, validation and the white-box health report.
+"""Dataset loading, validation and the health report.
 
 Accepted input: an ``.npz`` file with the four keys
 

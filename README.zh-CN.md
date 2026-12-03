@@ -1,6 +1,6 @@
 # pipesel
 
-**管道异物声学检测的「白盒」特征定维流水线。**
+**管道异物声学检测的 MLP 特征定维流水线。**
 English version: [README.md](README.md).
 
 `pipesel` 把一项完整的选维研究做成可运行的工具：308 维候选特征池、逐维剔除（SBS）流程，
@@ -110,7 +110,7 @@ pipesel extract --manifest manifest.csv --out-features data/features.npz --worke
 提取器实现文档里写死的频带网格（84 条谱带到奈奎斯特、60 条包络带），并把协议参数写进 npz 的
 `meta` 键。
 
-## 5. 白盒承诺
+## 5. 每一步都落成一个文件
 
 审稿人应当能**不读代码**就核对任何一个数字。为此：
 
@@ -140,10 +140,10 @@ pipesel extract --manifest manifest.csv --out-features data/features.npz --worke
 ## 7. 仓库结构
 
 ```
-src/pipesel/        config、dataset、features、splits、model、runner、
+src/pipesel/        config、mlp_pipeline、dataset、features、splits、model、runner、
                     exp1_greedy、exp2_learncurve、exp3_grid、subsets、verify、report、cli
 dims/               308 维维度表与频带表（无数据）
-docs/en, docs/zh/   协议、白盒说明、复现指南
+docs/en, docs/zh/   协议、MLP 流程说明、复现指南
 tests/              冒烟测试（不需要数据）
 ```
 

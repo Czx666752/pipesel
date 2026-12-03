@@ -1,7 +1,9 @@
 # -*- coding: utf-8 -*-
-"""White-box run bookkeeping.
+"""MLP pipeline bookkeeping.
 
-Every stage of every experiment writes its own directory with
+Every step of every experiment — data in, split, one fitted MLP, decision,
+checkpoint subset, learning curve, grid cell, re-verification — writes its own
+directory with
 
   * a machine-readable artifact (CSV / JSON),
   * an ``_about.md`` explaining, in Chinese and English, what the file is,
@@ -23,9 +25,9 @@ from pathlib import Path
 STAGE_ABOUT = {
     "01_dataset": {
         "zh": "数据集体检报告。记录样本数、每个管径/类别的条数、每一维的最小值/最大值/均值/标准差、"
-              "NaN 与 Inf 计数，以及输入文件的 SHA-256。这是「数据投入」的第一层白盒。",
+              "NaN 与 Inf 计数，以及输入文件的 SHA-256。这是「数据投入」的第一层留痕。",
         "en": "Dataset health report: sample counts per diameter and class, per-dimension min/max/mean/std, "
-              "NaN/Inf counts, and the SHA-256 of the input file. This is the first layer of white-box evidence.",
+              "NaN/Inf counts, and the SHA-256 of the input file. This is the first layer of the trace.",
         "files": {
             "dataset_report.json": ("全部统计量 / all statistics", "JSON"),
             "dim_stats.csv": ("逐维统计 / per-dimension statistics", "idx,name,mean,std,min,max,n_nan"),

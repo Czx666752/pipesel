@@ -16,7 +16,7 @@ import os
 import numpy as np
 
 from .config import PROTOCOL, Protocol
-from .whitebox import stage_dir, write_csv
+from .mlp_pipeline import stage_dir, write_csv
 
 
 def read_order(path):

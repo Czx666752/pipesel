@@ -20,7 +20,7 @@ import numpy as np
 from .config import PROTOCOL, Protocol
 from .runner import di_of, run_jobs
 from .splits import sample_train, split_exp1, split_exp23
-from .whitebox import stage_dir, write_csv
+from .mlp_pipeline import stage_dir, write_csv
 
 
 def _read(p):

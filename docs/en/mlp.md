@@ -1,5 +1,6 @@
-# White-box map
+# MLP pipeline map
 
+Every candidate dimension set is scored by the same MLP (`d → 256 → 128 → 64 → 32 → 1`).
 The rule is simple: **if a number is reported, it exists on disk, and the file that holds it
 says where it came from.**
 

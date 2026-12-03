@@ -19,7 +19,7 @@ from . import __version__
 from .config import PROTOCOL
 from .dataset import check_balance, dataset_report, dim_stats_rows, load_dataset
 from .runner import di_of
-from .whitebox import new_run, stage_dir, write_csv, write_json, write_manifest
+from .mlp_pipeline import new_run, stage_dir, write_csv, write_json, write_manifest
 
 
 def _proto(args):
@@ -240,7 +240,7 @@ def cmd_demo(args):
 def build_parser():
     p = argparse.ArgumentParser(
         prog="pipesel",
-        description="White-box feature-dimension selection / 白盒特征定维流水线 "
+        description="MLP-based feature-dimension selection / MLP 特征定维流水线 "
                     f"v{__version__}")
     sub = p.add_subparsers(dest="cmd", required=True)
 
@@ -270,7 +270,7 @@ def build_parser():
     s.add_argument("--stop-after", type=int, default=0, help="stop after N steps (debug)")
     s.add_argument("--resume", action="store_true")
     s.add_argument("--no-candidates", action="store_true",
-                   help="do not dump per-candidate rows (smaller, less white-box)")
+                   help="do not dump per-candidate rows (smaller, but a step is no longer auditable)")
     s.add_argument("--allow-any-dim", action="store_true")
     common(s)
     s.set_defaults(func=cmd_exp1)

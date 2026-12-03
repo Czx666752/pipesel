@@ -7,7 +7,8 @@ the winner. Ties are broken by column order (the lowest index wins), which is
 recorded as ``margin = 0`` in order.csv so a reviewer can see how often the
 decision was arbitrary.
 
-White-box: every single fitted model lands in ``03_exp1/candidates.csv``.
+Every fitted MLP lands in ``03_exp1/candidates.csv``: one row per candidate, per
+repetition, with the columns used and the resulting BA/TPR/TNR/ACC.
 """
 from __future__ import annotations
 
@@ -21,7 +22,7 @@ import numpy as np
 from .config import PROTOCOL, Protocol
 from .runner import run_jobs
 from .splits import split_exp1
-from .whitebox import CsvAppender, stage_dir, write_csv
+from .mlp_pipeline import CsvAppender, stage_dir, write_csv
 
 
 def cols_hash(cols) -> str:

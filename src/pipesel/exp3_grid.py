@@ -18,7 +18,7 @@ import numpy as np
 from .config import PROTOCOL, Protocol
 from .runner import run_jobs
 from .splits import sample_train, split_exp23
-from .whitebox import stage_dir, write_csv, write_json
+from .mlp_pipeline import stage_dir, write_csv, write_json
 
 TOL = 1e-4
 

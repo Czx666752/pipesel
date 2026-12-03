@@ -1,6 +1,6 @@
 # pipesel
 
-**White-box feature-dimension selection for acoustic foreign-object detection in pipes.**
+**MLP-based feature-dimension selection for acoustic foreign-object detection in pipes.**
 中文说明见 [README.zh-CN.md](README.zh-CN.md).
 
 `pipesel` packages one complete study into a runnable tool: a candidate feature pool of
@@ -116,7 +116,7 @@ single-column text file containing one waveform. The extractor implements the do
 band grid (84 spectral bands up to Nyquist, 60 envelope bands) and stores the protocol
 numbers inside the npz `meta` key.
 
-## 5. White-box contract
+## 5. Every step leaves a file
 
 Reviewers should be able to check any number without reading the code. Therefore:
 
@@ -151,10 +151,10 @@ the protocol constants, so they cannot drift from the code.
 ## 7. Repository layout
 
 ```
-src/pipesel/        config, dataset, features, splits, model, runner,
+src/pipesel/        config, mlp_pipeline, dataset, features, splits, model, runner,
                     exp1_greedy, exp2_learncurve, exp3_grid, subsets, verify, report, cli
 dims/               308-dimension table and band tables  (no data)
-docs/en, docs/zh/   protocol, white-box map, reproduction guide
+docs/en, docs/zh/   protocol, MLP pipeline map, reproduction guide
 tests/              smoke tests (no data required)
 ```
 

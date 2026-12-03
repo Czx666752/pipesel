@@ -4,7 +4,7 @@
 The real dataset cannot be published, so this module synthesises a small,
 clearly-labelled fake dataset with the same schema and runs the whole pipeline
 on it. The point is not the accuracy (it is fake data) but that every stage
-produces its white-box artifacts and that the exp-2 / exp-3 self-check passes.
+produces its per-step artifacts and that the exp-2 / exp-3 self-check passes.
 
 Run:  pipesel demo
 """
@@ -19,7 +19,7 @@ from . import exp1_greedy, exp2_learncurve, exp3_grid, subsets, verify
 from .config import PROTOCOL
 from .dataset import check_balance, dataset_report, dim_stats_rows
 from .runner import di_of
-from .whitebox import new_run, stage_dir, write_csv, write_json, write_manifest
+from .mlp_pipeline import new_run, stage_dir, write_csv, write_json, write_manifest
 
 N_PER_CLASS = 100
 N_DIM = 48

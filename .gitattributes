@@ -1,0 +1,10 @@
+# Everything else is text; LF in the repository.
+*       text=auto eol=lf
+
+# Byte-exact artifacts: a reviewer must be able to re-run `pipesel dims` and
+# diff the result against the committed CSVs without line-ending noise.
+# These rules come last because later patterns win.
+*.csv   -text
+*.npz   -text
+*.png   -text
+*.pdf   -text

@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pipesel"
+version = "1.0.0"
+description = "White-box feature-dimension selection for acoustic foreign-object detection in pipes / 管道异物声学检测的白盒特征定维流水线"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "pipesel contributors" }]
+keywords = [
+    "acoustic detection",
+    "non-destructive testing",
+    "feature selection",
+    "backward elimination",
+    "reproducibility",
+    "white-box",
+]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "torch>=2.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Czx666752/pipesel"
+Repository = "https://github.com/Czx666752/pipesel"
+Issues = "https://github.com/Czx666752/pipesel/issues"
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+pipesel = "pipesel.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+packages = ["pipesel"]
